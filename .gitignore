@@ -1,0 +1,12 @@
+.venv/
+bin/
+*.zip
+*.gguf
+part[0-9]*
+*.log
+*.tmp
+runs/
+mlruns/
+mlflow.db*
+__pycache__/
+build/

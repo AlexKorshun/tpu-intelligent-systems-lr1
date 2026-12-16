@@ -1,0 +1,17 @@
+{
+  "series": "check",
+  "slots": 1,
+  "context": 16384,
+  "threads": 8,
+  "cache": false,
+  "cases": [
+    [
+      128,
+      64,
+      1,
+      2
+    ]
+  ],
+  "ttft_limit_ms": 10000,
+  "tpot_limit_ms": 160
+}

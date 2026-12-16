@@ -1,0 +1,27 @@
+{
+  "lr0": {
+    "source": "sklearn.datasets.load_digits",
+    "version": "1.9.1",
+    "selected": 1797,
+    "excluded": 0,
+    "selection": "all",
+    "split_seed": 0,
+    "rule": "stratified 60/20/20; test first",
+    "sizes": {
+      "train": 1077,
+      "val": 360,
+      "test": 360
+    },
+    "sha256": "fce2701d9862df1ffe1f34f4ff0d459e7d10743c87d0637469a572b0a10537ba"
+  },
+  "lr1": {
+    "source": "https://www.gutenberg.org/cache/epub/1342/pg1342.txt",
+    "version": "2026-09-01",
+    "file": "data/book.txt",
+    "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75",
+    "total": 1,
+    "selected": 1,
+    "excluded": 0,
+    "rule": "Whole UTF-8 file. Start at It is a truth universally acknowledged. Model token offsets 0 for lengths, 1600*i for load (i=0..15)."
+  }
+}

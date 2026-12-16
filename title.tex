@@ -1,0 +1,35 @@
+% !TeX program = xelatex
+\documentclass[a4paper,12pt]{article}
+\usepackage{fontspec,graphicx,geometry,booktabs}
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{\setmainfont{DejaVu Serif}}
+\geometry{left=25mm,right=20mm,top=18mm,bottom=19mm}
+\setlength{\parindent}{7mm}
+\setlength{\parskip}{3pt}
+\newcommand{\sect}[1]{\par\medskip\noindent{\large\bfseries #1}\par\nobreak}
+\makeatletter\let\rowsinput\@@input\makeatother
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\begin{titlepage}\centering
+Министерство науки и высшего образования Российской Федерации\\
+Федеральное государственное автономное образовательное учреждение\\ высшего образования\\[1mm]
+\textbf{«НАЦИОНАЛЬНЫЙ ИССЛЕДОВАТЕЛЬСКИЙ\\ ТОМСКИЙ ПОЛИТЕХНИЧЕСКИЙ УНИВЕРСИТЕТ»}\\[8mm]
+Инженерная школа информационных технологий и робототехники\\
+Направление подготовки 09.04.01 Информатика и вычислительная техника\\
+Отделение информационных технологий
+\vfill
+{\Large\bfseries Отчёт по лабораторной работе №\,1\par}
+\vspace{3mm}
+{\large Инференс и развёртывание языковой модели\\ от одного запроса к серверу под нагрузкой\par}
+\vspace{3mm}
+по дисциплине «Интеллектуальные системы»
+\vfill
+\begin{flushleft}Студент\end{flushleft}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llll@{}}\toprule
+Группа & ФИО & Подпись & Дата\\\midrule
+8ВМ63 & Коршунов Александр Евгеньевич & & \\[2mm]\bottomrule\end{tabular*}
+\begin{flushleft}Проверил\end{flushleft}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lllll@{}}\toprule
+Должность & ФИО & Степень, звание & Подпись & Дата\\\midrule
+ & Григорьев Дмитрий Сергеевич  & Старший преподаватель & & \\[2mm]\bottomrule\end{tabular*}
+\vfill Томск — 2026 г.
+\end{titlepage}

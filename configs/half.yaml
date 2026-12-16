@@ -1,0 +1,29 @@
+{
+  "series": "half",
+  "slots": 4,
+  "context": 8192,
+  "threads": 8,
+  "cache": false,
+  "cases": [
+    [
+      1024,
+      128,
+      1,
+      16
+    ],
+    [
+      1024,
+      128,
+      2,
+      16
+    ],
+    [
+      1024,
+      128,
+      4,
+      16
+    ]
+  ],
+  "ttft_limit_ms": 10000,
+  "tpot_limit_ms": 160
+}
