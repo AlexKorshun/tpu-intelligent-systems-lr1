@@ -3,7 +3,18 @@
 
 [Отчёт](main.pdf) · [Паспорт](passport.md) · [Прогноз до опытов](prediction.md) · [Манифест](data/manifest.json)
 
-## Демонстрация без модели
+## Быстрый запуск с GitHub
+После клонирования распакуйте [результаты экспериментов](LR1-artifacts.zip) в корень проекта. Веса модели и дополнительные библиотеки для пересчёта не нужны.
+
+~~~powershell
+git clone https://github.com/AlexKorshun/tpu-intelligent-systems-lr1.git
+Set-Location tpu-intelligent-systems-lr1
+Expand-Archive LR1-artifacts.zip -DestinationPath .
+py -3.14 replay.py
+py -3.14 replay.py --limit 15
+~~~
+
+## Демонстрация из комплекта с Git bundle
 Распакуйте комплект в Windows, откройте PowerShell в папке с bundle. При наличии готового каталога LR1 с runs сразу переходите к двум последним командам из него. Для пересчёта достаточно стандартной библиотеки Python 3.14.
 
 ~~~powershell
